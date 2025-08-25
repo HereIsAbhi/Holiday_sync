@@ -1,0 +1,16 @@
+# Python virtual environment
+.venv/
+venv/
+
+# Google API credentials and tokens
+credentials.json
+token.json
+
+# Python cache and logs
+__pycache__/
+*.pyc
+*.pyo
+*.log
+
+# VS Code settings
+.vscode/
